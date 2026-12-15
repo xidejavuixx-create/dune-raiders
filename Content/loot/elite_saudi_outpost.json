@@ -3,8 +3,10 @@
   "rolls": 1,
   "guaranteed": [ { "itemOrTableId": "currency.dinar", "weight": 1, "minQty": 10, "maxQty": 25 } ],
   "entries": [
-    { "itemOrTableId": "wpn.flintlock.rusty", "weight": 50, "minQty": 1, "maxQty": 1 },
-    { "itemOrTableId": "wpn.scimitar.grandfather", "weight": 30, "minQty": 1, "maxQty": 1 },
+    { "itemOrTableId": "arm.chest.patched_thobe", "weight": 35, "minQty": 1, "maxQty": 1 },
+    { "itemOrTableId": "arm.charm.blue_bead", "weight": 25, "minQty": 1, "maxQty": 1 },
+    { "itemOrTableId": "arm.footwear.dune_sandals", "weight": 12, "minQty": 1, "maxQty": 1 },
+    { "itemOrTableId": "wpn.flintlock.caravan_guard", "weight": 8, "minQty": 1, "maxQty": 1 },
     { "itemOrTableId": "mat.desert_scrap", "weight": 20, "minQty": 1, "maxQty": 4 }
   ]
 }

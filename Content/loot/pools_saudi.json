@@ -1,0 +1,8 @@
+{
+  "id": "loot.pool.saudi_raid_legendary",
+  "rolls": 1,
+  "entries": [
+    { "itemOrTableId": "wpn.flintlock.dune_stalker", "weight": 50 },
+    { "itemOrTableId": "wpn.scimitar.najd_crescent", "weight": 50 }
+  ]
+}

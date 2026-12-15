@@ -1,0 +1,26 @@
+[
+  { "id": "wpn.flintlock.dune_stalker", "nameKey": "wpn.flintlock.dune_stalker.name", "archetype": "Flintlock Rifle", "slot": "Primary", "rarity": "Legendary", "element": "Physical",
+    "baseStats": { "damage": 46, "fireRateRpm": 110, "reloadSeconds": 1.35, "range": 30, "stability": 60, "critMultiplier": 1.65, "burstCount": 3, "magazine": 18, "reserves": 180 },
+    "perkColumns": [
+      { "columnId": "barrel", "rollsAtRarity": 2, "pool": [ { "id": "perk.barrel.smoothbore", "weight": 1 }, { "id": "perk.barrel.rifled", "weight": 1 }, { "id": "perk.barrel.engraved", "weight": 0.6 } ] },
+      { "columnId": "magazine", "rollsAtRarity": 2, "pool": [ { "id": "perk.mag.powder_horn", "weight": 1 }, { "id": "perk.mag.paper_cartridge", "weight": 1 } ] },
+      { "columnId": "trait1", "rollsAtRarity": 2, "pool": [ { "id": "perk.trait.steady_hands", "weight": 1 }, { "id": "perk.trait.desert_wind", "weight": 1 }, { "id": "perk.trait.opening_shot", "weight": 0.8 } ] },
+      { "columnId": "trait2", "rollsAtRarity": 2, "pool": [ { "id": "perk.trait.headhunter", "weight": 1 }, { "id": "perk.trait.second_wind", "weight": 1 } ] }
+    ],
+    "heroRestriction": [], "powerFloor": 600, "powerCap": 1200 },
+  { "id": "wpn.scimitar.najd_crescent", "nameKey": "wpn.scimitar.najd_crescent.name", "archetype": "Scimitar", "slot": "Special", "rarity": "Legendary", "element": "Physical",
+    "baseStats": { "damage": 68, "fireRateRpm": 95, "reloadSeconds": 0, "range": 2.4, "stability": 100, "critMultiplier": 1.6, "burstCount": 1, "magazine": 0, "reserves": 0 },
+    "perkColumns": [
+      { "columnId": "edge", "rollsAtRarity": 2, "pool": [ { "id": "perk.edge.keen", "weight": 1 }, { "id": "perk.edge.heavy", "weight": 1 } ] },
+      { "columnId": "trait1", "rollsAtRarity": 2, "pool": [ { "id": "perk.trait.second_wind", "weight": 1 }, { "id": "perk.trait.opening_shot", "weight": 1 } ] }
+    ],
+    "heroRestriction": [], "powerFloor": 600, "powerCap": 1200 },
+  { "id": "wpn.flintlock.caravan_guard", "nameKey": "wpn.flintlock.caravan_guard.name", "archetype": "Flintlock Rifle", "slot": "Primary", "rarity": "Rare", "element": "Physical",
+    "baseStats": { "damage": 44, "fireRateRpm": 110, "reloadSeconds": 1.4, "range": 28, "stability": 50, "critMultiplier": 1.6, "burstCount": 3, "magazine": 18, "reserves": 180 },
+    "perkColumns": [
+      { "columnId": "barrel", "rollsAtRarity": 1, "pool": [ { "id": "perk.barrel.smoothbore", "weight": 1 }, { "id": "perk.barrel.rifled", "weight": 1 } ] },
+      { "columnId": "magazine", "rollsAtRarity": 1, "pool": [ { "id": "perk.mag.powder_horn", "weight": 1 }, { "id": "perk.mag.paper_cartridge", "weight": 1 } ] },
+      { "columnId": "trait1", "rollsAtRarity": 1, "pool": [ { "id": "perk.trait.steady_hands", "weight": 1 }, { "id": "perk.trait.desert_wind", "weight": 1 } ] }
+    ],
+    "heroRestriction": [], "powerFloor": 100, "powerCap": 1000 }
+]

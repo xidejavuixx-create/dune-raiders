@@ -53,8 +53,9 @@ namespace DuneRaiders.Gameplay
 
         void OnDied()
         {
-            // Networked build: the instance server calls the Nakama "grant_loot" RPC with lootTableId here.
-            Debug.Log($"{name} defeated. Loot table: {lootTableId}");
+            // Offline prototype rolls locally. Networked build: the instance server calls the Nakama "grant_loot" RPC instead.
+            if (LootDirector.Instance != null) LootDirector.Instance.DropFor(lootTableId, name, transform.position);
+            else Debug.Log($"{name} defeated. Loot table: {lootTableId}");
             Destroy(gameObject, 0.5f);
         }
     }

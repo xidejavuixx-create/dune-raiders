@@ -16,7 +16,15 @@ namespace DuneRaiders.Loading
         public readonly Dictionary<string, AbilityDefinition> Abilities = new();
         public readonly Dictionary<string, WeaponDefinition> Weapons = new();
         public readonly Dictionary<string, PerkDefinition> Perks = new();
+        public readonly Dictionary<string, ArmorDefinition> Armor = new();
         public readonly Dictionary<string, LootTable> LootTables = new();
+
+        public Rarity? RarityOf(string id)
+        {
+            if (Weapons.TryGetValue(id, out var w)) return w.rarity;
+            if (Armor.TryGetValue(id, out var a)) return a.rarity;
+            return null;
+        }
 
         public static ContentDatabase LoadFrom(string root)
         {
@@ -25,8 +33,9 @@ namespace DuneRaiders.Loading
             LoadArrays(Path.Combine(root, "abilities"), db.Abilities, a => a.id);
             LoadArrays(Path.Combine(root, "weapons"), db.Weapons, w => w.id);
             LoadArrays(Path.Combine(root, "perks"), db.Perks, p => p.id);
+            LoadArrays(Path.Combine(root, "armor"), db.Armor, a => a.id);
             Load(Path.Combine(root, "loot"), db.LootTables, l => l.id);
-            Debug.Log($"Content loaded: {db.Heroes.Count} heroes, {db.Abilities.Count} abilities, {db.Weapons.Count} weapons, {db.Perks.Count} perks, {db.LootTables.Count} loot tables");
+            Debug.Log($"Content loaded: {db.Heroes.Count} heroes, {db.Abilities.Count} abilities, {db.Weapons.Count} weapons, {db.Perks.Count} perks, {db.Armor.Count} armor, {db.LootTables.Count} loot tables");
             return db;
         }
 

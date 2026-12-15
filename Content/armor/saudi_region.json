@@ -1,0 +1,7 @@
+[
+  { "id": "arm.headgear.colossus_shemagh", "slot": "Headgear", "rarity": "Legendary", "statRolls": [ { "stat": "Precision", "min": 4, "max": 30 }, { "stat": "Focus", "min": 2, "max": 20 } ], "perkPoolIds": ["perk.armor.sand_ward", "perk.armor.falconers_glove"], "setId": "set.sand_colossus" },
+  { "id": "arm.belt.colossus_sash", "slot": "Belt", "rarity": "Legendary", "statRolls": [ { "stat": "Vitality", "min": 4, "max": 30 }, { "stat": "Fortune", "min": 2, "max": 20 } ], "perkPoolIds": ["perk.armor.sand_ward", "perk.armor.oasis_spring"], "setId": "set.sand_colossus" },
+  { "id": "arm.footwear.dune_sandals", "slot": "Footwear", "rarity": "Rare", "statRolls": [ { "stat": "Agility", "min": 4, "max": 24 } ], "perkPoolIds": ["perk.armor.oasis_spring"] },
+  { "id": "arm.charm.blue_bead", "slot": "Charm", "rarity": "Uncommon", "statRolls": [ { "stat": "Fortune", "min": 2, "max": 16 } ], "perkPoolIds": [] },
+  { "id": "arm.chest.patched_thobe", "slot": "Chest", "rarity": "Common", "statRolls": [ { "stat": "Vitality", "min": 2, "max": 12 } ], "perkPoolIds": [] }
+]

@@ -21,3 +21,5 @@ crashlytics-buildid.txt
 # Nakama
 server/nakama/node_modules/
 server/nakama/build/
+ci/CoreTests/bin/
+ci/CoreTests/obj/

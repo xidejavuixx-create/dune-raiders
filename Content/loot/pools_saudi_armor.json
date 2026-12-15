@@ -1,0 +1,8 @@
+{
+  "id": "loot.pool.saudi_raid_armor",
+  "rolls": 1,
+  "entries": [
+    { "itemOrTableId": "arm.headgear.colossus_shemagh", "weight": 50 },
+    { "itemOrTableId": "arm.belt.colossus_sash", "weight": 50 }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+    "name": "DuneRaiders.Loot",
+    "rootNamespace": "DuneRaiders.Loot",
+    "references": ["DuneRaiders.Data"],
+    "noEngineReferences": true
+}

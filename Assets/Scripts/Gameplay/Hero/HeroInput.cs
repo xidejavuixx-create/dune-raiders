@@ -14,8 +14,10 @@ namespace DuneRaiders.Gameplay
         public bool RollPressed { get; private set; }
         public bool MeleePressed { get; private set; }
         public bool ReloadPressed { get; private set; }
+        public bool LaneUpPressed { get; private set; }   // hop to the background lane
+        public bool LaneDownPressed { get; private set; } // hop to the foreground lane
 
-        InputAction _move, _aimStick, _fire, _jump, _roll, _melee, _reload;
+        InputAction _move, _aimStick, _fire, _jump, _roll, _melee, _reload, _laneUp, _laneDown;
         Camera _cam;
 
         void Awake()
@@ -30,11 +32,13 @@ namespace DuneRaiders.Gameplay
             _roll = new InputAction("Roll", InputActionType.Button, "<Keyboard>/leftShift"); _roll.AddBinding("<Gamepad>/buttonEast");
             _melee = new InputAction("Melee", InputActionType.Button, "<Keyboard>/f"); _melee.AddBinding("<Mouse>/rightButton"); _melee.AddBinding("<Gamepad>/rightShoulder");
             _reload = new InputAction("Reload", InputActionType.Button, "<Keyboard>/r"); _reload.AddBinding("<Gamepad>/buttonWest");
+            _laneUp = new InputAction("LaneUp", InputActionType.Button, "<Keyboard>/w"); _laneUp.AddBinding("<Gamepad>/dpad/up");
+            _laneDown = new InputAction("LaneDown", InputActionType.Button, "<Keyboard>/s"); _laneDown.AddBinding("<Gamepad>/dpad/down");
         }
 
         void OnEnable() { foreach (var a in All()) a.Enable(); }
         void OnDisable() { foreach (var a in All()) a.Disable(); }
-        InputAction[] All() => new[] { _move, _aimStick, _fire, _jump, _roll, _melee, _reload };
+        InputAction[] All() => new[] { _move, _aimStick, _fire, _jump, _roll, _melee, _reload, _laneUp, _laneDown };
 
         void Update()
         {
@@ -45,6 +49,8 @@ namespace DuneRaiders.Gameplay
             RollPressed = _roll.WasPressedThisFrame();
             MeleePressed = _melee.WasPressedThisFrame();
             ReloadPressed = _reload.WasPressedThisFrame();
+            LaneUpPressed = _laneUp.WasPressedThisFrame();
+            LaneDownPressed = _laneDown.WasPressedThisFrame();
 
             var stick = _aimStick.ReadValue<Vector2>();
             if (stick.sqrMagnitude > 0.2f) AimDirection = stick.normalized;
