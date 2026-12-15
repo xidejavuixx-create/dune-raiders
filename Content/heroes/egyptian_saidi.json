@@ -1,0 +1,411 @@
+{
+  "id": "hero.egyptian_saidi",
+  "displayNameKey": "hero.egyptian_saidi.name",
+  "archetype": "Mid-Range Duelist / Counter-Striker",
+  "spineSkeleton": "spine/egyptian_saidi",
+  "baseStats": {
+    "vitality": 60,
+    "might": 70,
+    "precision": 80,
+    "agility": 55,
+    "focus": 60,
+    "fortune": 50,
+    "moveSpeed": 6.6,
+    "maxHealth": 1150,
+    "maxShield": 400
+  },
+  "statsPerLevel": {
+    "vitality": 0,
+    "might": 1,
+    "precision": 2,
+    "agility": 0,
+    "focus": 0,
+    "fortune": 0,
+    "moveSpeed": 0,
+    "maxHealth": 18,
+    "maxShield": 0
+  },
+  "startingWeaponIds": [
+    "wpn.double_barrel.village"
+  ],
+  "abilityIds": [
+    "ab.saidi.double_barrel",
+    "ab.saidi.galabeya_sidestep",
+    "ab.saidi.naboot_throw",
+    "ab.saidi.naboot_deflect",
+    "ab.saidi.tahtib_counter",
+    "ab.saidi.dagger_finish",
+    "ab.saidi.pride_of_the_said"
+  ],
+  "skillTree": {
+    "branches": [
+      {
+        "branch": "Active",
+        "nameKey": "tree.saidi.active",
+        "nodes": [
+          {
+            "id": "sn.saidi.heavy_slugs",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.double_barrel.damage",
+                "op": "mul",
+                "value": 1.05
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.quick_hands",
+            "tier": 1,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.double_barrel.reloadSeconds",
+                "op": "add",
+                "value": -0.1
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.returning_cane",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.saidi.weighted_cane"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.naboot_throw.hits",
+                "op": "add",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.weighted_cane",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.saidi.returning_cane"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.naboot_throw.staggerSeconds",
+                "op": "add",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.wide_guard",
+            "tier": 3,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.naboot_deflect.deflectWindowSeconds",
+                "op": "add",
+                "value": 0.1
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.return_to_sender",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.naboot_deflect.deflectDamageMultiplier",
+                "op": "add",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.buckshot",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.saidi.single_slug"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.double_barrel.mode",
+                "op": "set",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.single_slug",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.saidi.buckshot"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.double_barrel.chargedShot",
+                "op": "set",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "branch": "Passive",
+        "nameKey": "tree.saidi.passive",
+        "nodes": [
+          {
+            "id": "sn.saidi.upright_posture",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "stat.maxHealth",
+                "op": "mul",
+                "value": 1.04
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.cold_stare",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "damage.precision",
+                "op": "mul",
+                "value": 1.04
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.family_honour",
+            "tier": 2,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "damage.afterBeingHit",
+                "op": "add",
+                "value": 0.05
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.patient_hunter",
+            "tier": 3,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.galabeya_sidestep.nextShotBonusPct",
+                "op": "add",
+                "value": 0.2
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.a_proverb_for_it",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.tahtib_counter.cooldownSeconds",
+                "op": "add",
+                "value": -3
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.never_retreat",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.saidi.swift_justice"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "damageTaken.whileStanding",
+                "op": "mul",
+                "value": 0.85
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.swift_justice",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.saidi.never_retreat"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.dagger_finish.executeThresholdPct",
+                "op": "add",
+                "value": 0.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "branch": "Ultimate",
+        "nameKey": "tree.saidi.ultimate",
+        "nodes": [
+          {
+            "id": "sn.saidi.quiet_resolve",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.pride_of_the_said.cooldownSeconds",
+                "op": "add",
+                "value": -10
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.long_stand",
+            "tier": 1,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.pride_of_the_said.duration",
+                "op": "add",
+                "value": 1.5
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.feared_name",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.pride_of_the_said",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.saidi.feared_name"
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.stacked_pride",
+            "tier": 3,
+            "maxRank": 2,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.pride_of_the_said.stackPct",
+                "op": "add",
+                "value": 0.15
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.free_reloads",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.pride_of_the_said",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.saidi.free_reloads"
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.village_feud",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.saidi.single_combat"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.pride_of_the_said.finisherAoE",
+                "op": "set",
+                "value": 6
+              }
+            ]
+          },
+          {
+            "id": "sn.saidi.single_combat",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.saidi.village_feud"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.saidi.pride_of_the_said.finisherDamage",
+                "op": "add",
+                "value": 800
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tags": []
+}

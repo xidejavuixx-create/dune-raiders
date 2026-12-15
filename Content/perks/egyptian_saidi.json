@@ -1,0 +1,26 @@
+[
+  {
+    "id": "perk.mythic.two_answers",
+    "nameKey": "perk.mythic.two_answers.name",
+    "descriptionKey": "perk.mythic.two_answers.desc",
+    "trigger": "onCounter",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.patience_of_the_nile",
+    "nameKey": "perk.mythic.patience_of_the_nile.name",
+    "descriptionKey": "perk.mythic.patience_of_the_nile.desc",
+    "trigger": "idle",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.saidi_hero_bonus",
+    "nameKey": "perk.mythic.saidi_hero_bonus.name",
+    "descriptionKey": "perk.mythic.saidi_hero_bonus.desc",
+    "trigger": "passive",
+    "maxStacks": 1,
+    "effects": []
+  }
+]

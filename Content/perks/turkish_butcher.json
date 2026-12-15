@@ -1,0 +1,26 @@
+[
+  {
+    "id": "perk.mythic.thin_slices",
+    "nameKey": "perk.mythic.thin_slices.name",
+    "descriptionKey": "perk.mythic.thin_slices.desc",
+    "trigger": "onBleedMaxStacks",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.masters_appetite",
+    "nameKey": "perk.mythic.masters_appetite.name",
+    "descriptionKey": "perk.mythic.masters_appetite.desc",
+    "trigger": "onDetonationKill",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.turkish_hero_bonus",
+    "nameKey": "perk.mythic.turkish_hero_bonus.name",
+    "descriptionKey": "perk.mythic.turkish_hero_bonus.desc",
+    "trigger": "passive",
+    "maxStacks": 1,
+    "effects": []
+  }
+]

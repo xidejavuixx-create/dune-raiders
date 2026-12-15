@@ -1,0 +1,51 @@
+[
+  {
+    "id": "wpn.double_barrel.village",
+    "nameKey": "wpn.double_barrel.village.name",
+    "archetype": "Double-Barrel Rifle",
+    "slot": "Primary",
+    "rarity": "Common",
+    "element": "Physical",
+    "baseStats": {
+      "damage": 108.8,
+      "fireRateRpm": 90,
+      "reloadSeconds": 1.0,
+      "range": 22,
+      "stability": 60,
+      "critMultiplier": 1.8,
+      "burstCount": 2,
+      "magazine": 2,
+      "reserves": 60
+    },
+    "heroRestriction": [],
+    "powerFloor": 1,
+    "powerCap": 100
+  },
+  {
+    "id": "wpn.double_barrel.old_man_of_the_river",
+    "nameKey": "wpn.double_barrel.old_man_of_the_river.name",
+    "archetype": "Double-Barrel Rifle",
+    "slot": "Primary",
+    "rarity": "Mythic",
+    "element": "Physical",
+    "baseStats": {
+      "damage": 128,
+      "fireRateRpm": 90,
+      "reloadSeconds": 1.0,
+      "range": 22,
+      "stability": 60,
+      "critMultiplier": 1.8,
+      "burstCount": 2,
+      "magazine": 2,
+      "reserves": 60
+    },
+    "fixedPerkIds": [
+      "perk.mythic.two_answers",
+      "perk.mythic.patience_of_the_nile",
+      "perk.mythic.saidi_hero_bonus"
+    ],
+    "heroRestriction": [],
+    "powerFloor": 900,
+    "powerCap": 1200
+  }
+]

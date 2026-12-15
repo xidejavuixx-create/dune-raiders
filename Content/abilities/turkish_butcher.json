@@ -1,0 +1,124 @@
+[
+  {
+    "id": "ab.turkish.shawerma_carve",
+    "slot": "Primary",
+    "cooldownSeconds": 0,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 70,
+    "range": 2.8,
+    "statusEffectIds": [
+      "se.bleed"
+    ],
+    "animationEvent": "shawerma_carve",
+    "parameters": {
+      "hits": 2,
+      "bleedDpsPerStack": 15,
+      "maxStacks": 5,
+      "bleedSeconds": 5
+    }
+  },
+  {
+    "id": "ab.turkish.market_shove",
+    "slot": "Movement",
+    "cooldownSeconds": 8,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 100,
+    "range": 5,
+    "statusEffectIds": [
+      "se.knockback"
+    ],
+    "animationEvent": "market_shove",
+    "parameters": {
+      "knockback": 2.5
+    }
+  },
+  {
+    "id": "ab.turkish.cleaver_toss",
+    "slot": "Grenade",
+    "cooldownSeconds": 10,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 120,
+    "range": 9,
+    "statusEffectIds": [
+      "se.bleed"
+    ],
+    "animationEvent": "cleaver_toss",
+    "parameters": {
+      "passes": 2,
+      "bleedStacksPerHit": 2
+    }
+  },
+  {
+    "id": "ab.turkish.thigh_slam",
+    "slot": "Melee",
+    "cooldownSeconds": 9,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 200,
+    "range": 4,
+    "statusEffectIds": [
+      "se.stagger"
+    ],
+    "animationEvent": "thigh_slam",
+    "parameters": {
+      "radius": 4,
+      "staggerSeconds": 1.0
+    }
+  },
+  {
+    "id": "ab.turkish.hook_and_chain",
+    "slot": "Class",
+    "cooldownSeconds": 12,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 80,
+    "range": 12,
+    "statusEffectIds": [
+      "se.pull"
+    ],
+    "animationEvent": "hook_and_chain",
+    "parameters": {
+      "heavyThresholdHealth": 3000
+    }
+  },
+  {
+    "id": "ab.turkish.quick_snack",
+    "slot": "Class",
+    "cooldownSeconds": 25,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 0,
+    "range": 0,
+    "statusEffectIds": [
+      "se.regen"
+    ],
+    "animationEvent": "quick_snack",
+    "parameters": {
+      "healPctMaxHealth": 0.25,
+      "durationSeconds": 3
+    }
+  },
+  {
+    "id": "ab.turkish.grand_rotisserie",
+    "slot": "Ultimate",
+    "cooldownSeconds": 210,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 60,
+    "range": 3.5,
+    "statusEffectIds": [
+      "se.bleed",
+      "se.pull"
+    ],
+    "animationEvent": "grand_rotisserie",
+    "parameters": {
+      "duration": 8,
+      "tickSeconds": 0.25,
+      "lifestealPct": 0.2,
+      "pullStrength": 4
+    }
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "id": "ab.saidi.double_barrel",
+    "slot": "Primary",
+    "cooldownSeconds": 0,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 110,
+    "range": 20,
+    "statusEffectIds": [],
+    "animationEvent": "double_barrel",
+    "parameters": {
+      "shells": 2,
+      "shotIntervalSeconds": 0.25,
+      "reloadSeconds": 1.1,
+      "precisionMultiplier": 1.8
+    }
+  },
+  {
+    "id": "ab.saidi.galabeya_sidestep",
+    "slot": "Movement",
+    "cooldownSeconds": 5,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 0,
+    "range": 3,
+    "statusEffectIds": [],
+    "animationEvent": "galabeya_sidestep",
+    "parameters": {
+      "iframeSeconds": 0.2,
+      "nextShotBonusPct": 0.2
+    }
+  },
+  {
+    "id": "ab.saidi.naboot_throw",
+    "slot": "Grenade",
+    "cooldownSeconds": 11,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 90,
+    "range": 10,
+    "statusEffectIds": [
+      "se.stagger"
+    ],
+    "animationEvent": "naboot_throw",
+    "parameters": {
+      "hits": 2
+    }
+  },
+  {
+    "id": "ab.saidi.naboot_deflect",
+    "slot": "Melee",
+    "cooldownSeconds": 4,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 0,
+    "range": 2,
+    "statusEffectIds": [],
+    "animationEvent": "naboot_deflect",
+    "parameters": {
+      "blockPct": 0.7,
+      "deflectWindowSeconds": 0.3,
+      "deflectDamageMultiplier": 1.5
+    }
+  },
+  {
+    "id": "ab.saidi.tahtib_counter",
+    "slot": "Class",
+    "cooldownSeconds": 10,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 260,
+    "range": 2.5,
+    "statusEffectIds": [
+      "se.stun"
+    ],
+    "animationEvent": "tahtib_counter",
+    "parameters": {
+      "stanceSeconds": 1.0,
+      "stunSeconds": 2.0
+    }
+  },
+  {
+    "id": "ab.saidi.dagger_finish",
+    "slot": "Class",
+    "cooldownSeconds": 14,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 200,
+    "range": 2,
+    "statusEffectIds": [],
+    "animationEvent": "dagger_finish",
+    "parameters": {
+      "executeThresholdPct": 0.2
+    }
+  },
+  {
+    "id": "ab.saidi.pride_of_the_said",
+    "slot": "Ultimate",
+    "cooldownSeconds": 220,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 0,
+    "range": 0,
+    "statusEffectIds": [
+      "se.stagger"
+    ],
+    "animationEvent": "pride_of_the_said",
+    "parameters": {
+      "duration": 8,
+      "stackPct": 0.5,
+      "finisherDamage": 1200
+    }
+  }
+]

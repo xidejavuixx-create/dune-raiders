@@ -1,0 +1,412 @@
+{
+  "id": "hero.turkish_butcher",
+  "displayNameKey": "hero.turkish_butcher.name",
+  "archetype": "Heavy Juggernaut / Bleed and Sustain",
+  "spineSkeleton": "spine/turkish_butcher",
+  "baseStats": {
+    "vitality": 95,
+    "might": 85,
+    "precision": 35,
+    "agility": 35,
+    "focus": 50,
+    "fortune": 55,
+    "moveSpeed": 6.0,
+    "maxHealth": 1700,
+    "maxShield": 300
+  },
+  "statsPerLevel": {
+    "vitality": 2,
+    "might": 1,
+    "precision": 0,
+    "agility": 0,
+    "focus": 0,
+    "fortune": 0,
+    "moveSpeed": 0,
+    "maxHealth": 28,
+    "maxShield": 0
+  },
+  "startingWeaponIds": [
+    "wpn.shawerma_knife.shop"
+  ],
+  "abilityIds": [
+    "ab.turkish.shawerma_carve",
+    "ab.turkish.market_shove",
+    "ab.turkish.cleaver_toss",
+    "ab.turkish.thigh_slam",
+    "ab.turkish.hook_and_chain",
+    "ab.turkish.quick_snack",
+    "ab.turkish.grand_rotisserie"
+  ],
+  "skillTree": {
+    "branches": [
+      {
+        "branch": "Active",
+        "nameKey": "tree.turkish.active",
+        "nodes": [
+          {
+            "id": "sn.turkish.honed_blade",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.shawerma_carve.damage",
+                "op": "mul",
+                "value": 1.05
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.deep_cuts",
+            "tier": 1,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.shawerma_carve.maxStacks",
+                "op": "add",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.twin_cleavers",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.turkish.sharpened_return"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.cleaver_toss.projectiles",
+                "op": "add",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.sharpened_return",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.turkish.twin_cleavers"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.cleaver_toss.returnDamageMultiplier",
+                "op": "add",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.longer_chain",
+            "tier": 3,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.hook_and_chain.range",
+                "op": "add",
+                "value": 3
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.hook_then_slam",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.hook_and_chain",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.turkish.hook_then_slam"
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.butchers_mark",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.turkish.slow_roast"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.shawerma_carve.detonateAtStacks",
+                "op": "set",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.slow_roast",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.turkish.butchers_mark"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.shawerma_carve.bleedSeconds",
+                "op": "add",
+                "value": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "branch": "Passive",
+        "nameKey": "tree.turkish.passive",
+        "nodes": [
+          {
+            "id": "sn.turkish.big_appetite",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "stat.maxHealth",
+                "op": "mul",
+                "value": 1.06
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.leather_apron",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "damageTaken.all",
+                "op": "mul",
+                "value": 0.97
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.second_helping",
+            "tier": 2,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.quick_snack.charges",
+                "op": "add",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.share_the_plate",
+            "tier": 3,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.quick_snack",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.turkish.share_the_plate"
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.blood_feast",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "heal.onBleedTick",
+                "op": "add",
+                "value": 0.02
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.unmovable",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.turkish.the_haggler"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "immunity.knockback",
+                "op": "set",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.the_haggler",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.turkish.unmovable"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "boss.damageTaken",
+                "op": "mul",
+                "value": 0.9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "branch": "Ultimate",
+        "nameKey": "tree.turkish.ultimate",
+        "nodes": [
+          {
+            "id": "sn.turkish.hungry_again",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.grand_rotisserie.cooldownSeconds",
+                "op": "add",
+                "value": -10
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.extra_spin",
+            "tier": 1,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.grand_rotisserie.duration",
+                "op": "add",
+                "value": 1.5
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.stronger_draw",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.grand_rotisserie.pullStrength",
+                "op": "add",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.well_done",
+            "tier": 3,
+            "maxRank": 2,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.grand_rotisserie.bleedStacksPerTick",
+                "op": "add",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.carving_station",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.grand_rotisserie",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.turkish.carving_station"
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.feast_for_all",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.turkish.masters_cut"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.grand_rotisserie.allyHealShare",
+                "op": "add",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "id": "sn.turkish.masters_cut",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.turkish.feast_for_all"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.turkish.grand_rotisserie.finisher",
+                "op": "set",
+                "value": 1500
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tags": []
+}
