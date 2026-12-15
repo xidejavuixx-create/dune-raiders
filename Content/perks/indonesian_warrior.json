@@ -1,0 +1,26 @@
+[
+  {
+    "id": "perk.mythic.wavy_blade",
+    "nameKey": "perk.mythic.wavy_blade.name",
+    "descriptionKey": "perk.mythic.wavy_blade.desc",
+    "trigger": "onCrit",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.hidden_in_mist",
+    "nameKey": "perk.mythic.hidden_in_mist.name",
+    "descriptionKey": "perk.mythic.hidden_in_mist.desc",
+    "trigger": "onKillInSmoke",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.indonesian_hero_bonus",
+    "nameKey": "perk.mythic.indonesian_hero_bonus.name",
+    "descriptionKey": "perk.mythic.indonesian_hero_bonus.desc",
+    "trigger": "passive",
+    "maxStacks": 1,
+    "effects": []
+  }
+]

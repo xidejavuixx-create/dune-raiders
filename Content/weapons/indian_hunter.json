@@ -1,0 +1,51 @@
+[
+  {
+    "id": "wpn.throwing_knives.bazaar",
+    "nameKey": "wpn.throwing_knives.bazaar.name",
+    "archetype": "Throwing Knives",
+    "slot": "Primary",
+    "rarity": "Common",
+    "element": "Fire",
+    "baseStats": {
+      "damage": 30.6,
+      "fireRateRpm": 540,
+      "reloadSeconds": 1.2,
+      "range": 20,
+      "stability": 75,
+      "critMultiplier": 1.6,
+      "burstCount": 1,
+      "magazine": 30,
+      "reserves": 300
+    },
+    "heroRestriction": [],
+    "powerFloor": 1,
+    "powerCap": 100
+  },
+  {
+    "id": "wpn.throwing_knives.saffron_fang",
+    "nameKey": "wpn.throwing_knives.saffron_fang.name",
+    "archetype": "Throwing Knives",
+    "slot": "Primary",
+    "rarity": "Mythic",
+    "element": "Fire",
+    "baseStats": {
+      "damage": 36,
+      "fireRateRpm": 540,
+      "reloadSeconds": 1.2,
+      "range": 20,
+      "stability": 75,
+      "critMultiplier": 1.6,
+      "burstCount": 1,
+      "magazine": 30,
+      "reserves": 300
+    },
+    "fixedPerkIds": [
+      "perk.mythic.kindling",
+      "perk.mythic.firewalker",
+      "perk.mythic.indian_hero_bonus"
+    ],
+    "heroRestriction": [],
+    "powerFloor": 900,
+    "powerCap": 1200
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "id": "ab.indian.knife_fan",
+    "slot": "Primary",
+    "cooldownSeconds": 0,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 30,
+    "range": 18,
+    "statusEffectIds": [],
+    "animationEvent": "knife_fan",
+    "parameters": {
+      "knivesPerSecond": 8,
+      "quiver": 24,
+      "retrievable": 1
+    }
+  },
+  {
+    "id": "ab.indian.blazing_dash",
+    "slot": "Movement",
+    "cooldownSeconds": 6,
+    "charges": 1,
+    "element": "Fire",
+    "baseDamage": 25,
+    "range": 6,
+    "statusEffectIds": [
+      "se.burn"
+    ],
+    "animationEvent": "blazing_dash",
+    "parameters": {
+      "trailSeconds": 3
+    }
+  },
+  {
+    "id": "ab.indian.fireball",
+    "slot": "Grenade",
+    "cooldownSeconds": 10,
+    "charges": 2,
+    "element": "Fire",
+    "baseDamage": 220,
+    "range": 16,
+    "statusEffectIds": [
+      "se.burn"
+    ],
+    "animationEvent": "fireball",
+    "parameters": {
+      "radius": 3,
+      "burnDps": 40,
+      "burnSeconds": 4
+    }
+  },
+  {
+    "id": "ab.indian.twin_knife_slash",
+    "slot": "Melee",
+    "cooldownSeconds": 3,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 60,
+    "range": 1.8,
+    "statusEffectIds": [],
+    "animationEvent": "twin_knife_slash",
+    "parameters": {
+      "hits": 2,
+      "vsBurningBonusPct": 0.5
+    }
+  },
+  {
+    "id": "ab.indian.ring_of_fire",
+    "slot": "Class",
+    "cooldownSeconds": 18,
+    "charges": 1,
+    "element": "Fire",
+    "baseDamage": 80,
+    "range": 4,
+    "statusEffectIds": [
+      "se.burn",
+      "se.knockback"
+    ],
+    "animationEvent": "ring_of_fire",
+    "parameters": {
+      "durationSeconds": 5
+    }
+  },
+  {
+    "id": "ab.indian.ember_mark",
+    "slot": "Class",
+    "cooldownSeconds": 7,
+    "charges": 1,
+    "element": "Fire",
+    "baseDamage": 60,
+    "range": 18,
+    "statusEffectIds": [
+      "se.marked"
+    ],
+    "animationEvent": "ember_mark",
+    "parameters": {
+      "nextFireballBonusPct": 0.4
+    }
+  },
+  {
+    "id": "ab.indian.thousand_lanterns",
+    "slot": "Ultimate",
+    "cooldownSeconds": 230,
+    "charges": 1,
+    "element": "Fire",
+    "baseDamage": 150,
+    "range": 30,
+    "statusEffectIds": [
+      "se.burn"
+    ],
+    "animationEvent": "thousand_lanterns",
+    "parameters": {
+      "duration": 8,
+      "lanterns": 24
+    }
+  }
+]

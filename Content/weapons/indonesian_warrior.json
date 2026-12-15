@@ -1,0 +1,51 @@
+[
+  {
+    "id": "wpn.tombak.village",
+    "nameKey": "wpn.tombak.village.name",
+    "archetype": "Spear",
+    "slot": "Primary",
+    "rarity": "Common",
+    "element": "Physical",
+    "baseStats": {
+      "damage": 127.5,
+      "fireRateRpm": 80,
+      "reloadSeconds": 0,
+      "range": 1.8,
+      "stability": 100,
+      "critMultiplier": 2.2,
+      "burstCount": 1,
+      "magazine": 0,
+      "reserves": 0
+    },
+    "heroRestriction": [],
+    "powerFloor": 1,
+    "powerCap": 100
+  },
+  {
+    "id": "wpn.keris.naga_keris",
+    "nameKey": "wpn.keris.naga_keris.name",
+    "archetype": "Keris",
+    "slot": "Special",
+    "rarity": "Mythic",
+    "element": "Physical",
+    "baseStats": {
+      "damage": 150,
+      "fireRateRpm": 80,
+      "reloadSeconds": 0,
+      "range": 1.8,
+      "stability": 100,
+      "critMultiplier": 2.2,
+      "burstCount": 1,
+      "magazine": 0,
+      "reserves": 0
+    },
+    "fixedPerkIds": [
+      "perk.mythic.wavy_blade",
+      "perk.mythic.hidden_in_mist",
+      "perk.mythic.indonesian_hero_bonus"
+    ],
+    "heroRestriction": [],
+    "powerFloor": 900,
+    "powerCap": 1200
+  }
+]

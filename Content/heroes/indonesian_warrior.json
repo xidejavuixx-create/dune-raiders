@@ -1,0 +1,412 @@
+{
+  "id": "hero.indonesian_warrior",
+  "displayNameKey": "hero.indonesian_warrior.name",
+  "archetype": "Agile Skirmisher / Smoke and Thrust",
+  "spineSkeleton": "spine/indonesian_warrior",
+  "baseStats": {
+    "vitality": 50,
+    "might": 65,
+    "precision": 70,
+    "agility": 90,
+    "focus": 60,
+    "fortune": 55,
+    "moveSpeed": 7.6,
+    "maxHealth": 950,
+    "maxShield": 350
+  },
+  "statsPerLevel": {
+    "vitality": 0,
+    "might": 0,
+    "precision": 1,
+    "agility": 2,
+    "focus": 0,
+    "fortune": 0,
+    "moveSpeed": 0,
+    "maxHealth": 14,
+    "maxShield": 0
+  },
+  "startingWeaponIds": [
+    "wpn.tombak.village"
+  ],
+  "abilityIds": [
+    "ab.indonesian.tombak_thrust",
+    "ab.indonesian.monsoon_step",
+    "ab.indonesian.ember_smoke",
+    "ab.indonesian.keris_strike",
+    "ab.indonesian.spear_vault",
+    "ab.indonesian.volcanic_embers",
+    "ab.indonesian.spirit_of_the_keris"
+  ],
+  "skillTree": {
+    "branches": [
+      {
+        "branch": "Active",
+        "nameKey": "tree.indonesian.active",
+        "nodes": [
+          {
+            "id": "sn.indonesian.hardened_tip",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.tombak_thrust.damage",
+                "op": "mul",
+                "value": 1.05
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.longer_shaft",
+            "tier": 1,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.tombak_thrust.range",
+                "op": "add",
+                "value": 0.4
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.third_step",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indonesian.storm_step"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.monsoon_step.charges",
+                "op": "add",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.storm_step",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indonesian.third_step"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.monsoon_step",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.indonesian.storm_step"
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.twin_embers",
+            "tier": 3,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.volcanic_embers.projectiles",
+                "op": "add",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.vault_and_stab",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.spear_vault",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.indonesian.vault_and_stab"
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.sweeping_tombak",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indonesian.piercing_line"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.tombak_thrust.sweep",
+                "op": "set",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.piercing_line",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indonesian.sweeping_tombak"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.tombak_thrust.pierce",
+                "op": "add",
+                "value": 99
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "branch": "Passive",
+        "nameKey": "tree.indonesian.passive",
+        "nodes": [
+          {
+            "id": "sn.indonesian.light_feet",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "stat.moveSpeed",
+                "op": "mul",
+                "value": 1.03
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.patient_eye",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "crit.chance",
+                "op": "add",
+                "value": 0.03
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.mist_walker",
+            "tier": 2,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.ember_smoke.durationSeconds",
+                "op": "add",
+                "value": 1.5
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.unseen",
+            "tier": 3,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "stealth.onDashInSmoke",
+                "op": "set",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.first_strike",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "damage.fromStealth",
+                "op": "add",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.river_flow",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indonesian.island_spirit"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "cooldown.onCrit",
+                "op": "add",
+                "value": -0.5
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.island_spirit",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indonesian.river_flow"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "allies.evasionInSmoke",
+                "op": "add",
+                "value": 0.15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "branch": "Ultimate",
+        "nameKey": "tree.indonesian.ultimate",
+        "nodes": [
+          {
+            "id": "sn.indonesian.calm_breath",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.spirit_of_the_keris.cooldownSeconds",
+                "op": "add",
+                "value": -10
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.lingering_spirit",
+            "tier": 1,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.spirit_of_the_keris.duration",
+                "op": "add",
+                "value": 1.5
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.more_doubles",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.spirit_of_the_keris.decoys",
+                "op": "add",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.sharper_spirit",
+            "tier": 3,
+            "maxRank": 2,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.spirit_of_the_keris.mirrorDamagePct",
+                "op": "add",
+                "value": 0.15
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.doubles_explode",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.spirit_of_the_keris",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.indonesian.doubles_explode"
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.thousand_blades",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indonesian.one_true_keris"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.spirit_of_the_keris.extraBlades",
+                "op": "add",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "id": "sn.indonesian.one_true_keris",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indonesian.thousand_blades"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indonesian.spirit_of_the_keris.mirrorDamagePct",
+                "op": "add",
+                "value": 0.6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tags": []
+}

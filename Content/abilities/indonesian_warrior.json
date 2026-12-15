@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ab.indonesian.tombak_thrust",
+    "slot": "Primary",
+    "cooldownSeconds": 0,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 65,
+    "range": 3.2,
+    "statusEffectIds": [],
+    "animationEvent": "tombak_thrust",
+    "parameters": {
+      "hits": 3,
+      "pierce": 3,
+      "lungeDistance": 2
+    }
+  },
+  {
+    "id": "ab.indonesian.monsoon_step",
+    "slot": "Movement",
+    "cooldownSeconds": 5,
+    "charges": 2,
+    "element": "Physical",
+    "baseDamage": 0,
+    "range": 4,
+    "statusEffectIds": [],
+    "animationEvent": "monsoon_step",
+    "parameters": {
+      "iframeSeconds": 0.15
+    }
+  },
+  {
+    "id": "ab.indonesian.ember_smoke",
+    "slot": "Grenade",
+    "cooldownSeconds": 16,
+    "charges": 1,
+    "element": "Fire",
+    "baseDamage": 15,
+    "range": 5,
+    "statusEffectIds": [
+      "se.burn",
+      "se.concealed"
+    ],
+    "animationEvent": "ember_smoke",
+    "parameters": {
+      "radius": 5,
+      "durationSeconds": 6,
+      "allyEvasionPct": 0.25
+    }
+  },
+  {
+    "id": "ab.indonesian.keris_strike",
+    "slot": "Melee",
+    "cooldownSeconds": 4,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 150,
+    "range": 1.8,
+    "statusEffectIds": [],
+    "animationEvent": "keris_strike",
+    "parameters": {
+      "guaranteedCritFromBehindOrSmoke": 1,
+      "critMultiplier": 2.0
+    }
+  },
+  {
+    "id": "ab.indonesian.spear_vault",
+    "slot": "Class",
+    "cooldownSeconds": 8,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 180,
+    "range": 5,
+    "statusEffectIds": [
+      "se.stagger"
+    ],
+    "animationEvent": "spear_vault",
+    "parameters": {}
+  },
+  {
+    "id": "ab.indonesian.volcanic_embers",
+    "slot": "Class",
+    "cooldownSeconds": 9,
+    "charges": 1,
+    "element": "Fire",
+    "baseDamage": 50,
+    "range": 14,
+    "statusEffectIds": [
+      "se.burn"
+    ],
+    "animationEvent": "volcanic_embers",
+    "parameters": {
+      "projectiles": 3,
+      "burnDps": 25,
+      "burnSeconds": 3
+    }
+  },
+  {
+    "id": "ab.indonesian.spirit_of_the_keris",
+    "slot": "Ultimate",
+    "cooldownSeconds": 210,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 0,
+    "range": 0,
+    "statusEffectIds": [],
+    "animationEvent": "spirit_of_the_keris",
+    "parameters": {
+      "duration": 10,
+      "mirrorDamagePct": 0.7,
+      "decoys": 2
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "perk.mythic.kindling",
+    "nameKey": "perk.mythic.kindling.name",
+    "descriptionKey": "perk.mythic.kindling.desc",
+    "trigger": "everyNthShot",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.firewalker",
+    "nameKey": "perk.mythic.firewalker.name",
+    "descriptionKey": "perk.mythic.firewalker.desc",
+    "trigger": "onDashThroughOwnFire",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.indian_hero_bonus",
+    "nameKey": "perk.mythic.indian_hero_bonus.name",
+    "descriptionKey": "perk.mythic.indian_hero_bonus.desc",
+    "trigger": "passive",
+    "maxStacks": 1,
+    "effects": []
+  }
+]

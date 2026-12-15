@@ -1,0 +1,412 @@
+{
+  "id": "hero.indian_hunter",
+  "displayNameKey": "hero.indian_hunter.name",
+  "archetype": "Elemental Pyromancer / Assassin",
+  "spineSkeleton": "spine/indian_hunter",
+  "baseStats": {
+    "vitality": 45,
+    "might": 50,
+    "precision": 75,
+    "agility": 80,
+    "focus": 90,
+    "fortune": 60,
+    "moveSpeed": 7.2,
+    "maxHealth": 900,
+    "maxShield": 350
+  },
+  "statsPerLevel": {
+    "vitality": 0,
+    "might": 0,
+    "precision": 0,
+    "agility": 1,
+    "focus": 2,
+    "fortune": 0,
+    "moveSpeed": 0,
+    "maxHealth": 13,
+    "maxShield": 0
+  },
+  "startingWeaponIds": [
+    "wpn.throwing_knives.bazaar"
+  ],
+  "abilityIds": [
+    "ab.indian.knife_fan",
+    "ab.indian.blazing_dash",
+    "ab.indian.fireball",
+    "ab.indian.twin_knife_slash",
+    "ab.indian.ring_of_fire",
+    "ab.indian.ember_mark",
+    "ab.indian.thousand_lanterns"
+  ],
+  "skillTree": {
+    "branches": [
+      {
+        "branch": "Active",
+        "nameKey": "tree.indian.active",
+        "nodes": [
+          {
+            "id": "sn.indian.balanced_blades",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.knife_fan.damage",
+                "op": "mul",
+                "value": 1.05
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.deep_quiver",
+            "tier": 1,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.knife_fan.quiver",
+                "op": "add",
+                "value": 6
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.big_fireball",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indian.triple_fireball"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.fireball.radius",
+                "op": "add",
+                "value": 1.5
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.triple_fireball",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indian.big_fireball"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.fireball.charges",
+                "op": "add",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.searing_knives",
+            "tier": 3,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.knife_fan",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.indian.searing_knives"
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.wall_of_flame",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.blazing_dash.trailSeconds",
+                "op": "add",
+                "value": 3
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.fire_rain",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indian.sun_strike"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.fireball.splits",
+                "op": "set",
+                "value": 3
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.sun_strike",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indian.fire_rain"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.fireball.directHitMultiplier",
+                "op": "add",
+                "value": 0.8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "branch": "Passive",
+        "nameKey": "tree.indian.passive",
+        "nodes": [
+          {
+            "id": "sn.indian.old_bones_quick_feet",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "stat.moveSpeed",
+                "op": "mul",
+                "value": 1.03
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.fire_in_the_belly",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "damage.fire",
+                "op": "mul",
+                "value": 1.04
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.knife_collector",
+            "tier": 2,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.knife_fan.pickupRadius",
+                "op": "add",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.warm_welcome",
+            "tier": 3,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "heal.onBurnKill",
+                "op": "add",
+                "value": 40
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.ash_cloak",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "damageTaken.whileOnFireGround",
+                "op": "mul",
+                "value": 0.8
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.wildfire",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indian.cool_head"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "burn.spreadOnDeath",
+                "op": "set",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.cool_head",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indian.wildfire"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "crit.chance.vsBurning",
+                "op": "add",
+                "value": 0.15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "branch": "Ultimate",
+        "nameKey": "tree.indian.ultimate",
+        "nodes": [
+          {
+            "id": "sn.indian.festival_spirit",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.thousand_lanterns.cooldownSeconds",
+                "op": "add",
+                "value": -10
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.more_lanterns",
+            "tier": 1,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.thousand_lanterns.lanterns",
+                "op": "add",
+                "value": 6
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.lantern_light",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.thousand_lanterns",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.indian.lantern_light"
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.hotter_wicks",
+            "tier": 3,
+            "maxRank": 2,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.thousand_lanterns.baseDamage",
+                "op": "mul",
+                "value": 1.1
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.lanterns_linger",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.thousand_lanterns",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.indian.lanterns_linger"
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.night_sky",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indian.guiding_light"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.thousand_lanterns.screenWide",
+                "op": "set",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.indian.guiding_light",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.indian.night_sky"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.indian.thousand_lanterns.focusMarked",
+                "op": "set",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tags": []
+}
