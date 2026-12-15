@@ -1,0 +1,9 @@
+{
+    "name": "DuneRaiders.Combat.Core",
+    "rootNamespace": "DuneRaiders.Combat",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "noEngineReferences": true
+}
