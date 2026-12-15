@@ -1,0 +1,26 @@
+[
+  {
+    "id": "perk.mythic.fertile_ground",
+    "nameKey": "perk.mythic.fertile_ground.name",
+    "descriptionKey": "perk.mythic.fertile_ground.desc",
+    "trigger": "onCloudExpire",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.ricochet_pellet",
+    "nameKey": "perk.mythic.ricochet_pellet.name",
+    "descriptionKey": "perk.mythic.ricochet_pellet.desc",
+    "trigger": "onDirectHit",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.sudanese_hero_bonus",
+    "nameKey": "perk.mythic.sudanese_hero_bonus.name",
+    "descriptionKey": "perk.mythic.sudanese_hero_bonus.desc",
+    "trigger": "passive",
+    "maxStacks": 1,
+    "effects": []
+  }
+]

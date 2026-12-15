@@ -1,0 +1,51 @@
+[
+  {
+    "id": "wpn.sling.herders",
+    "nameKey": "wpn.sling.herders.name",
+    "archetype": "Sling",
+    "slot": "Primary",
+    "rarity": "Common",
+    "element": "Physical",
+    "baseStats": {
+      "damage": 69.7,
+      "fireRateRpm": 110,
+      "reloadSeconds": 1.0,
+      "range": 24,
+      "stability": 80,
+      "critMultiplier": 1.6,
+      "burstCount": 1,
+      "magazine": 14,
+      "reserves": 140
+    },
+    "heroRestriction": [],
+    "powerFloor": 1,
+    "powerCap": 100
+  },
+  {
+    "id": "wpn.sling.gift_of_the_nile",
+    "nameKey": "wpn.sling.gift_of_the_nile.name",
+    "archetype": "Sling",
+    "slot": "Primary",
+    "rarity": "Mythic",
+    "element": "Toxic",
+    "baseStats": {
+      "damage": 82,
+      "fireRateRpm": 110,
+      "reloadSeconds": 1.0,
+      "range": 24,
+      "stability": 80,
+      "critMultiplier": 1.6,
+      "burstCount": 1,
+      "magazine": 14,
+      "reserves": 140
+    },
+    "fixedPerkIds": [
+      "perk.mythic.fertile_ground",
+      "perk.mythic.ricochet_pellet",
+      "perk.mythic.sudanese_hero_bonus"
+    ],
+    "heroRestriction": [],
+    "powerFloor": 900,
+    "powerCap": 1200
+  }
+]

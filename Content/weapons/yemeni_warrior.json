@@ -1,0 +1,51 @@
+[
+  {
+    "id": "wpn.jambiya.heirloom",
+    "nameKey": "wpn.jambiya.heirloom.name",
+    "archetype": "Jambiya",
+    "slot": "Primary",
+    "rarity": "Common",
+    "element": "Physical",
+    "baseStats": {
+      "damage": 61.2,
+      "fireRateRpm": 150,
+      "reloadSeconds": 0,
+      "range": 2.8,
+      "stability": 100,
+      "critMultiplier": 1.5,
+      "burstCount": 3,
+      "magazine": 0,
+      "reserves": 0
+    },
+    "heroRestriction": [],
+    "powerFloor": 1,
+    "powerCap": 100
+  },
+  {
+    "id": "wpn.jambiya.sabaean_crest",
+    "nameKey": "wpn.jambiya.sabaean_crest.name",
+    "archetype": "Jambiya",
+    "slot": "Primary",
+    "rarity": "Mythic",
+    "element": "Physical",
+    "baseStats": {
+      "damage": 72,
+      "fireRateRpm": 150,
+      "reloadSeconds": 0,
+      "range": 2.8,
+      "stability": 100,
+      "critMultiplier": 1.5,
+      "burstCount": 3,
+      "magazine": 0,
+      "reserves": 0
+    },
+    "fixedPerkIds": [
+      "perk.mythic.crescent_cleave",
+      "perk.mythic.highland_blood",
+      "perk.mythic.yemeni_hero_bonus"
+    ],
+    "heroRestriction": [],
+    "powerFloor": 900,
+    "powerCap": 1200
+  }
+]

@@ -1,0 +1,415 @@
+{
+  "id": "hero.sudanese_shepherd",
+  "displayNameKey": "hero.sudanese_shepherd.name",
+  "archetype": "Tactical Support / Area Denial",
+  "spineSkeleton": "spine/sudanese_shepherd",
+  "baseStats": {
+    "vitality": 55,
+    "might": 45,
+    "precision": 65,
+    "agility": 60,
+    "focus": 85,
+    "fortune": 60,
+    "moveSpeed": 6.8,
+    "maxHealth": 1000,
+    "maxShield": 450
+  },
+  "statsPerLevel": {
+    "vitality": 0,
+    "might": 0,
+    "precision": 0,
+    "agility": 0,
+    "focus": 2,
+    "fortune": 1,
+    "moveSpeed": 0,
+    "maxHealth": 16,
+    "maxShield": 0
+  },
+  "startingWeaponIds": [
+    "wpn.sling.herders"
+  ],
+  "abilityIds": [
+    "ab.sudanese.sling_lob",
+    "ab.sudanese.herders_vault",
+    "ab.sudanese.dung_cloud",
+    "ab.sudanese.assaya_sweep",
+    "ab.sudanese.shibr_strike",
+    "ab.sudanese.shepherds_call",
+    "ab.sudanese.herd_arrives"
+  ],
+  "skillTree": {
+    "branches": [
+      {
+        "branch": "Active",
+        "nameKey": "tree.sudanese.active",
+        "nodes": [
+          {
+            "id": "sn.sudanese.strong_arm",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.sling_lob.damage",
+                "op": "mul",
+                "value": 1.06
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.bigger_pouch",
+            "tier": 1,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.sling_lob.pouch",
+                "op": "add",
+                "value": 3
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.lingering_cloud",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.sudanese.rolling_cloud"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.dung_cloud.durationSeconds",
+                "op": "add",
+                "value": 3
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.rolling_cloud",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.sudanese.lingering_cloud"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.dung_cloud",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.sudanese.rolling_cloud"
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.crooked_catch",
+            "tier": 3,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.assaya_sweep",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.sudanese.crooked_catch"
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.triple_lob",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.sling_lob",
+                "op": "grant",
+                "value": 3,
+                "grantId": "fx.sudanese.triple_lob"
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.toxic_barrage",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.sudanese.shepherds_aim"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.sling_lob.splashPoisonSeconds",
+                "op": "add",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.shepherds_aim",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.sudanese.toxic_barrage"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.sling_lob.directHitMultiplier",
+                "op": "add",
+                "value": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "branch": "Passive",
+        "nameKey": "tree.sudanese.passive",
+        "nodes": [
+          {
+            "id": "sn.sudanese.patient_watch",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "stat.maxShield",
+                "op": "mul",
+                "value": 1.05
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.knows_the_land",
+            "tier": 1,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "loot.supplyCacheChance",
+                "op": "add",
+                "value": 0.05
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.sure_footed",
+            "tier": 2,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.herders_vault.cooldownSeconds",
+                "op": "add",
+                "value": -1
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.louder_call",
+            "tier": 3,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.shepherds_call.range",
+                "op": "add",
+                "value": 6
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.steady_hands",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "allies.reviveSpeed",
+                "op": "mul",
+                "value": 1.5
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.the_good_shepherd",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.sudanese.lone_drover"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.shepherds_call",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.sudanese.the_good_shepherd"
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.lone_drover",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.sudanese.the_good_shepherd"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "damage.whenNoAllyNear",
+                "op": "add",
+                "value": 0.15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "branch": "Ultimate",
+        "nameKey": "tree.sudanese.ultimate",
+        "nodes": [
+          {
+            "id": "sn.sudanese.early_whistle",
+            "tier": 1,
+            "maxRank": 3,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.herd_arrives.cooldownSeconds",
+                "op": "add",
+                "value": -10
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.more_goats",
+            "tier": 1,
+            "maxRank": 2,
+            "costPerRank": 1,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.herd_arrives.passes",
+                "op": "add",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.trampled_path",
+            "tier": 2,
+            "maxRank": 1,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.herd_arrives",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.sudanese.trampled_path"
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.sheltering_herd",
+            "tier": 3,
+            "maxRank": 2,
+            "costPerRank": 2,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.herd_arrives.allyShieldPerPass",
+                "op": "add",
+                "value": 50
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.old_billy",
+            "tier": 4,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.herd_arrives",
+                "op": "grant",
+                "value": 1,
+                "grantId": "fx.sudanese.old_billy"
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.great_migration",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.sudanese.single_file"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.herd_arrives.screenWide",
+                "op": "set",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "id": "sn.sudanese.single_file",
+            "tier": 5,
+            "maxRank": 1,
+            "costPerRank": 3,
+            "prerequisiteIds": [],
+            "exclusiveWithIds": [
+              "sn.sudanese.great_migration"
+            ],
+            "modifiersPerRank": [
+              {
+                "target": "ab.sudanese.herd_arrives.focusTarget",
+                "op": "set",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tags": []
+}

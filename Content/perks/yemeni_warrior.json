@@ -1,0 +1,26 @@
+[
+  {
+    "id": "perk.mythic.crescent_cleave",
+    "nameKey": "perk.mythic.crescent_cleave.name",
+    "descriptionKey": "perk.mythic.crescent_cleave.desc",
+    "trigger": "onComboFinisher",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.highland_blood",
+    "nameKey": "perk.mythic.highland_blood.name",
+    "descriptionKey": "perk.mythic.highland_blood.desc",
+    "trigger": "onKillDuringUltimate",
+    "maxStacks": 1,
+    "effects": []
+  },
+  {
+    "id": "perk.mythic.yemeni_hero_bonus",
+    "nameKey": "perk.mythic.yemeni_hero_bonus.name",
+    "descriptionKey": "perk.mythic.yemeni_hero_bonus.desc",
+    "trigger": "passive",
+    "maxStacks": 1,
+    "effects": []
+  }
+]

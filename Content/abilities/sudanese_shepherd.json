@@ -1,0 +1,124 @@
+[
+  {
+    "id": "ab.sudanese.sling_lob",
+    "slot": "Primary",
+    "cooldownSeconds": 0,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 70,
+    "range": 22,
+    "statusEffectIds": [],
+    "animationEvent": "sling_lob",
+    "parameters": {
+      "splashRadius": 1.5,
+      "shotIntervalSeconds": 0.6,
+      "pouch": 12
+    }
+  },
+  {
+    "id": "ab.sudanese.herders_vault",
+    "slot": "Movement",
+    "cooldownSeconds": 6,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 0,
+    "range": 5,
+    "statusEffectIds": [
+      "se.haste"
+    ],
+    "animationEvent": "herders_vault",
+    "parameters": {
+      "allyHastePct": 0.15,
+      "hasteSeconds": 3
+    }
+  },
+  {
+    "id": "ab.sudanese.dung_cloud",
+    "slot": "Grenade",
+    "cooldownSeconds": 15,
+    "charges": 1,
+    "element": "Toxic",
+    "baseDamage": 35,
+    "range": 18,
+    "statusEffectIds": [
+      "se.poison",
+      "se.blind"
+    ],
+    "animationEvent": "dung_cloud",
+    "parameters": {
+      "radius": 4,
+      "durationSeconds": 6,
+      "blindMissPct": 0.4
+    }
+  },
+  {
+    "id": "ab.sudanese.assaya_sweep",
+    "slot": "Melee",
+    "cooldownSeconds": 5,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 90,
+    "range": 2.6,
+    "statusEffectIds": [
+      "se.knockback"
+    ],
+    "animationEvent": "assaya_sweep",
+    "parameters": {
+      "arcDegrees": 270,
+      "knockback": 3
+    }
+  },
+  {
+    "id": "ab.sudanese.shibr_strike",
+    "slot": "Class",
+    "cooldownSeconds": 7,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 110,
+    "range": 3,
+    "statusEffectIds": [
+      "se.bleed"
+    ],
+    "animationEvent": "shibr_strike",
+    "parameters": {
+      "bleedDps": 30,
+      "bleedSeconds": 5
+    }
+  },
+  {
+    "id": "ab.sudanese.shepherds_call",
+    "slot": "Class",
+    "cooldownSeconds": 30,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 0,
+    "range": 12,
+    "statusEffectIds": [
+      "se.fortified"
+    ],
+    "animationEvent": "shepherds_call",
+    "parameters": {
+      "allyDamageReductionPct": 0.2,
+      "allyShield": 150,
+      "durationSeconds": 6
+    }
+  },
+  {
+    "id": "ab.sudanese.herd_arrives",
+    "slot": "Ultimate",
+    "cooldownSeconds": 230,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 400,
+    "range": 40,
+    "statusEffectIds": [
+      "se.knockdown"
+    ],
+    "animationEvent": "herd_arrives",
+    "parameters": {
+      "passes": 3,
+      "durationSeconds": 8,
+      "allyShieldPerPass": 100
+    }
+  }
+]

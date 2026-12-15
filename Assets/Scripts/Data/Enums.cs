@@ -4,7 +4,7 @@ namespace DuneRaiders.Data
     public enum Element { Physical, Fire, Toxic, Shock, Sand }
     public enum WeaponSlot { Primary, Special, Heavy }
     public enum ArmorSlot { Headgear, Chest, Belt, Footwear, Charm }
-    public enum AbilitySlot { Primary, Movement, Grenade, Melee, Companion, CompanionAlt, Ultimate }
+    public enum AbilitySlot { Primary, Movement, Grenade, Melee, Companion, CompanionAlt, Class, Passive, Ultimate }
     public enum TreeBranch { Active, Passive, Ultimate }
     public enum StatId { Vitality, Might, Precision, Agility, Focus, Fortune }
 }

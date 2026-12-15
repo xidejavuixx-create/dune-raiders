@@ -1,0 +1,124 @@
+[
+  {
+    "id": "ab.yemeni.jambiya_flurry",
+    "slot": "Primary",
+    "cooldownSeconds": 0,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 60,
+    "range": 2.4,
+    "statusEffectIds": [
+      "se.knockback"
+    ],
+    "animationEvent": "jambiya_flurry",
+    "parameters": {
+      "hits": 3,
+      "finisherDamage": 95,
+      "fervorPerHit": 6
+    }
+  },
+  {
+    "id": "ab.yemeni.highland_leap",
+    "slot": "Movement",
+    "cooldownSeconds": 7,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 140,
+    "range": 4,
+    "statusEffectIds": [
+      "se.stagger"
+    ],
+    "animationEvent": "highland_leap",
+    "parameters": {
+      "slamRadius": 2.5
+    }
+  },
+  {
+    "id": "ab.yemeni.qat_spray",
+    "slot": "Grenade",
+    "cooldownSeconds": 12,
+    "charges": 1,
+    "element": "Toxic",
+    "baseDamage": 18,
+    "range": 6,
+    "statusEffectIds": [
+      "se.poison",
+      "se.slow"
+    ],
+    "animationEvent": "qat_spray",
+    "parameters": {
+      "pellets": 8,
+      "coneDegrees": 50,
+      "poisonDps": 25,
+      "poisonSeconds": 4,
+      "slowPct": 0.3
+    }
+  },
+  {
+    "id": "ab.yemeni.belt_bash",
+    "slot": "Melee",
+    "cooldownSeconds": 9,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 180,
+    "range": 3,
+    "statusEffectIds": [
+      "se.stagger"
+    ],
+    "animationEvent": "belt_bash",
+    "parameters": {
+      "staggerSeconds": 1.0
+    }
+  },
+  {
+    "id": "ab.yemeni.majlis_taunt",
+    "slot": "Class",
+    "cooldownSeconds": 20,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 0,
+    "range": 10,
+    "statusEffectIds": [
+      "se.taunt"
+    ],
+    "animationEvent": "majlis_taunt",
+    "parameters": {
+      "durationSeconds": 4,
+      "damageReductionPct": 0.3
+    }
+  },
+  {
+    "id": "ab.yemeni.fervor",
+    "slot": "Passive",
+    "cooldownSeconds": 0,
+    "charges": 1,
+    "element": "Physical",
+    "baseDamage": 0,
+    "range": 0,
+    "statusEffectIds": [],
+    "animationEvent": "fervor",
+    "parameters": {
+      "max": 100,
+      "decayPerSecond": 4,
+      "spinDamage": 220,
+      "spinRadius": 3
+    }
+  },
+  {
+    "id": "ab.yemeni.highland_frenzy",
+    "slot": "Ultimate",
+    "cooldownSeconds": 200,
+    "charges": 1,
+    "element": "Toxic",
+    "baseDamage": 0,
+    "range": 0,
+    "statusEffectIds": [],
+    "animationEvent": "highland_frenzy",
+    "parameters": {
+      "duration": 10,
+      "attackSpeedPct": 0.5,
+      "lifestealPct": 0.15,
+      "freeSprayEveryHits": 3
+    }
+  }
+]
