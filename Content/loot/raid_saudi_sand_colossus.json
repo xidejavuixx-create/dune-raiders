@@ -1,0 +1,15 @@
+{
+  "id": "loot.raid.saudi.sand_colossus",
+  "rolls": 2,
+  "guaranteed": [
+    { "itemOrTableId": "currency.dinar", "weight": 1, "minQty": 250, "maxQty": 400 },
+    { "itemOrTableId": "loot.pool.saudi_raid_legendary", "weight": 1, "minQty": 1, "maxQty": 1 }
+  ],
+  "entries": [
+    { "itemOrTableId": "loot.pool.saudi_raid_armor", "weight": 60, "minQty": 1, "maxQty": 1 },
+    { "itemOrTableId": "mat.colossus_core", "weight": 35, "minQty": 1, "maxQty": 3 },
+    { "itemOrTableId": "wpn.flintlock.desert_whisper", "weight": 5, "minQty": 1, "maxQty": 1, "requiresTags": ["firstClearWeekly"] }
+  ],
+  "pity": { "trackedItemId": "wpn.flintlock.desert_whisper", "baseChance": 0.05, "incrementPerMiss": 0.02, "hardPityAt": 20 },
+  "conditions": [ { "type": "weeklyLockout", "value": "raid.saudi" } ]
+}

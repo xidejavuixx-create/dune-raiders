@@ -1,0 +1,60 @@
+{
+  "id": "hero.saudi_hunter",
+  "displayNameKey": "hero.saudi_hunter.name",
+  "archetype": "Marksman / Pet Summoner",
+  "spineSkeleton": "spine/saudi_hunter",
+  "companionSkeleton": "spine/falcon",
+  "baseStats": { "vitality": 60, "might": 45, "precision": 85, "agility": 65, "focus": 70, "fortune": 60, "moveSpeed": 6.5, "maxHealth": 1100, "maxShield": 400 },
+  "statsPerLevel": { "vitality": 0, "might": 0, "precision": 2, "agility": 0, "focus": 1, "fortune": 1, "moveSpeed": 0, "maxHealth": 18, "maxShield": 0 },
+  "startingWeaponIds": ["wpn.flintlock.rusty", "wpn.scimitar.grandfather", "relic.falconer_whistle"],
+  "abilityIds": [
+    "ab.saudi.flintlock_volley", "ab.saudi.dune_roll", "ab.saudi.gahwa_flask", "ab.saudi.scimitar_riposte",
+    "ab.saudi.falcon_dive", "ab.saudi.spotters_eye", "ab.saudi.falcon_ult"
+  ],
+  "skillTree": {
+    "branches": [
+      {
+        "branch": "Active", "nameKey": "tree.saudi.active",
+        "nodes": [
+          { "id": "sn.saudi.steady_breath", "tier": 1, "maxRank": 3, "costPerRank": 1, "modifiersPerRank": [ { "target": "ab.saudi.flintlock_volley.precisionDamage", "op": "mul", "value": 1.05 } ] },
+          { "id": "sn.saudi.trained_talons", "tier": 1, "maxRank": 3, "costPerRank": 1, "modifiersPerRank": [ { "target": "ab.saudi.falcon_dive.cooldownSeconds", "op": "add", "value": -0.75 } ] },
+          { "id": "sn.saudi.powder_horn", "tier": 2, "maxRank": 2, "costPerRank": 1, "modifiersPerRank": [ { "target": "weapon.primary.magazine", "op": "add", "value": 3 } ] },
+          { "id": "sn.saudi.double_dive", "tier": 2, "maxRank": 1, "costPerRank": 2, "prerequisiteIds": ["sn.saudi.trained_talons"], "exclusiveWithIds": ["sn.saudi.talon_grip"], "modifiersPerRank": [ { "target": "ab.saudi.falcon_dive.extraTargets", "op": "add", "value": 1 } ] },
+          { "id": "sn.saudi.talon_grip", "tier": 2, "maxRank": 1, "costPerRank": 2, "prerequisiteIds": ["sn.saudi.trained_talons"], "exclusiveWithIds": ["sn.saudi.double_dive"], "modifiersPerRank": [ { "target": "ab.saudi.falcon_dive", "op": "grant", "value": 1.5, "grantId": "se.pinned" } ] },
+          { "id": "sn.saudi.gahwa_refill", "tier": 3, "maxRank": 2, "costPerRank": 1, "modifiersPerRank": [ { "target": "ab.saudi.gahwa_flask.cooldownSeconds", "op": "add", "value": -2 }, { "target": "ab.saudi.gahwa_flask.charges", "op": "add", "value": 1 } ] },
+          { "id": "sn.saudi.sandstorm_roll", "tier": 3, "maxRank": 1, "costPerRank": 2, "modifiersPerRank": [ { "target": "ab.saudi.dune_roll", "op": "grant", "value": 3, "grantId": "fx.sand_cloud_always" } ] },
+          { "id": "sn.saudi.hunters_patience", "tier": 4, "maxRank": 1, "costPerRank": 3, "modifiersPerRank": [ { "target": "ab.saudi.flintlock_volley", "op": "grant", "value": 3, "grantId": "ab.saudi.charged_shot" } ] },
+          { "id": "sn.saudi.aerial_strike_package", "tier": 5, "maxRank": 1, "costPerRank": 3, "exclusiveWithIds": ["sn.saudi.blade_dancer"], "modifiersPerRank": [ { "target": "ab.saudi.spotters_eye.autoDives", "op": "add", "value": 3 } ] },
+          { "id": "sn.saudi.blade_dancer", "tier": 5, "maxRank": 1, "costPerRank": 3, "exclusiveWithIds": ["sn.saudi.aerial_strike_package"], "modifiersPerRank": [ { "target": "ab.saudi.scimitar_riposte", "op": "grant", "value": 3, "grantId": "se.blade_dancer" } ] }
+        ]
+      },
+      {
+        "branch": "Passive", "nameKey": "tree.saudi.passive",
+        "nodes": [
+          { "id": "sn.saudi.desert_hardened", "tier": 1, "maxRank": 3, "costPerRank": 1, "modifiersPerRank": [ { "target": "stat.maxHealth", "op": "mul", "value": 1.04 }, { "target": "resist.fire", "op": "add", "value": 0.05 } ] },
+          { "id": "sn.saudi.sharp_eyes", "tier": 1, "maxRank": 3, "costPerRank": 1, "modifiersPerRank": [ { "target": "damage.vsMarked", "op": "add", "value": 0.04 } ] },
+          { "id": "sn.saudi.falcons_loyalty", "tier": 2, "maxRank": 2, "costPerRank": 2, "modifiersPerRank": [ { "target": "passive", "op": "grant", "value": 20, "grantId": "passive.saudi.loyal_dive" } ] },
+          { "id": "sn.saudi.generous_host", "tier": 2, "maxRank": 2, "costPerRank": 1, "modifiersPerRank": [ { "target": "passive", "op": "grant", "value": 4, "grantId": "passive.saudi.host_regen" } ] },
+          { "id": "sn.saudi.treasure_sense", "tier": 3, "maxRank": 1, "costPerRank": 2, "modifiersPerRank": [ { "target": "ab.saudi.fetch.radius", "op": "add", "value": 4 }, { "target": "loot.eliteBonusCacheChance", "op": "add", "value": 0.05 } ] },
+          { "id": "sn.saudi.patched_thobe", "tier": 3, "maxRank": 2, "costPerRank": 1, "modifiersPerRank": [ { "target": "damageTaken.aboveHealthPct70", "op": "mul", "value": 0.94 } ] },
+          { "id": "sn.saudi.bond_of_the_hunt", "tier": 4, "maxRank": 1, "costPerRank": 3, "modifiersPerRank": [ { "target": "ultimate.energyOnMarkedPrecisionKill", "op": "add", "value": 0.02 } ] },
+          { "id": "sn.saudi.lone_hunter", "tier": 5, "maxRank": 1, "costPerRank": 3, "exclusiveWithIds": ["sn.saudi.pack_leader"], "modifiersPerRank": [ { "target": "damage.weaponWhenAlone10m", "op": "add", "value": 0.15 } ] },
+          { "id": "sn.saudi.pack_leader", "tier": 5, "maxRank": 1, "costPerRank": 3, "exclusiveWithIds": ["sn.saudi.lone_hunter"], "modifiersPerRank": [ { "target": "se.marked.fireteamCritChance", "op": "add", "value": 0.10 } ] }
+        ]
+      },
+      {
+        "branch": "Ultimate", "nameKey": "tree.saudi.ultimate",
+        "nodes": [
+          { "id": "sn.saudi.clear_pronunciation", "tier": 1, "maxRank": 3, "costPerRank": 1, "modifiersPerRank": [ { "target": "ab.saudi.falcon_ult.cooldownSeconds", "op": "add", "value": -10 } ] },
+          { "id": "sn.saudi.golden_plumage", "tier": 1, "maxRank": 2, "costPerRank": 1, "modifiersPerRank": [ { "target": "ab.saudi.falcon_ult.duration", "op": "add", "value": 1.5 } ] },
+          { "id": "sn.saudi.echoing_cry", "tier": 2, "maxRank": 1, "costPerRank": 2, "modifiersPerRank": [ { "target": "ab.saudi.falcon_ult", "op": "grant", "value": 8, "grantId": "se.stagger_aoe" } ] },
+          { "id": "sn.saudi.shared_glory", "tier": 3, "maxRank": 2, "costPerRank": 2, "modifiersPerRank": [ { "target": "ab.saudi.falcon_ult.allyDamageVsMarked", "op": "add", "value": 0.08 } ] },
+          { "id": "sn.saudi.feathers_of_gold", "tier": 4, "maxRank": 1, "costPerRank": 3, "modifiersPerRank": [ { "target": "ab.saudi.falcon_ult", "op": "grant", "value": 0.05, "grantId": "pickup.golden_feather" } ] },
+          { "id": "sn.saudi.sovereign_of_the_sky", "tier": 5, "maxRank": 1, "costPerRank": 3, "exclusiveWithIds": ["sn.saudi.the_royal_hunt"], "modifiersPerRank": [ { "target": "ab.saudi.falcon_ult.finisher", "op": "grant", "value": 12, "grantId": "ab.saudi.ult_sky_storm" } ] },
+          { "id": "sn.saudi.the_royal_hunt", "tier": 5, "maxRank": 1, "costPerRank": 3, "exclusiveWithIds": ["sn.saudi.sovereign_of_the_sky"], "modifiersPerRank": [ { "target": "ab.saudi.falcon_ult.mode", "op": "grant", "value": 0.15, "grantId": "ab.saudi.ult_royal_hunt" } ] }
+        ]
+      }
+    ]
+  },
+  "tags": ["ranged", "pet", "precision"]
+}
